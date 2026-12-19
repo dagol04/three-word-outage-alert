@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Status Page Green</title>
+<style>
+  * { box-sizing: border-box; margin: 0; }
+  body {
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+    background: #0b1220; color: #e8eef7; min-height: 100vh;
+    display: flex; align-items: center; justify-content: center; padding: 48px;
+  }
+  .card { max-width: 920px; width: 100%; }
+  .kicker {
+    display: flex; align-items: center; gap: 12px;
+    font-size: 15px; letter-spacing: .18em; text-transform: uppercase; color: #8fa3bf;
+  }
+  .dot { width: 16px; height: 16px; border-radius: 50%; background: #2ee06f;
+         box-shadow: 0 0 0 6px rgba(46,224,111,.18); }
+  h1 { font-size: 84px; line-height: 1.05; margin: 28px 0 14px; font-weight: 800; }
+  h1 .green { color: #2ee06f; }
+  .reason { font-size: 34px; color: #aebfd6; font-style: italic; }
+  .bar { height: 10px; border-radius: 6px; background: #2ee06f; margin: 44px 0 18px; }
+  .meta { display: flex; justify-content: space-between; font-size: 16px; color: #7286a3; }
+  .meta b { color: #c9d6e8; font-weight: 600; }
+</style>
+</head>
+<body>
+  <main class="card">
+    <div class="kicker"><span class="dot"></span> All systems operational</div>
+    <h1>Status Page <span class="green">Green</span></h1>
+    <p class="reason">(customers are our monitoring)</p>
+    <div class="bar"></div>
+    <div class="meta"><span>Uptime <b>100.00%</b></span><span>Incidents <b>none reported*</b></span><span>*by us</span></div>
+  </main>
+</body>
+</html>
